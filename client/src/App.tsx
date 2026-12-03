@@ -7,7 +7,7 @@ import { Lobby } from './components/Lobby';
 import { GameTable } from './components/GameTable';
 import { RulesModal } from './components/RulesModal';
 
-const STORAGE_KEY = 'tebak_simbol_session_v1';
+const STORAGE_KEY = 'try_to_guess_session_v1';
 
 export default function App() {
   const [gameState, setGameState] = useState<GameState | null>(null);
@@ -100,7 +100,7 @@ export default function App() {
     <div className="app-shell">
       <header className="topbar">
         <div className="brand">
-          <div className="brand-logo">TEBAK SIMBOL</div>
+          <div className="brand-logo">TRY TO GUESS</div>
           <span className="brand-sub">Deduction Card Game</span>
         </div>
 

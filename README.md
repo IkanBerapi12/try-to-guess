@@ -1,6 +1,8 @@
-# TEBAK SIMBOL — Multiplayer Deduction Card Game
+# TRY TO GUESS — Multiplayer Deduction Card Game
 
 Game kartu deduksi multiplayer real-time berbasis web (React + TypeScript + Vite + PeerJS WebRTC P2P) yang dapat langsung dimainkan secara online melalui **GitHub Pages** tanpa server backend terpisah.
+
+**Live Play (GitHub Pages):** https://ikanberapi12.github.io/try-to-guess/
 
 ## Fitur Utama
 

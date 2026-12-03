@@ -17,8 +17,8 @@ export interface ActionAck {
   [key: string]: unknown;
 }
 
-const ROOM_PREFIX = 'tebak-simbol-v1-';
-const HOST_BACKUP_KEY = 'tebak_simbol_host_backup_v1';
+const ROOM_PREFIX = 'try-to-guess-v1-';
+const HOST_BACKUP_KEY = 'try_to_guess_host_backup_v1';
 const BOT_NAMES = ['Bot Detektif', 'Bot Sherlock', 'Bot Cerdas', 'Bot Taktik', 'Bot Mata Elang', 'Bot Master'];
 
 const ICE_CONFIG: RTCConfiguration = {

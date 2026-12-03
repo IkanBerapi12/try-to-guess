@@ -193,7 +193,7 @@ export const Lobby: React.FC<LobbyProps> = ({
           <span style={{ color: '#e2e8f0' }}>♣</span>
           <span style={{ color: '#e2e8f0' }}>♠</span>
         </div>
-        <h1>TEBAK SIMBOL</h1>
+        <h1>TRY TO GUESS</h1>
         <p>
           Game kartu deduksi 2–6 pemain tanpa server. Tebak simbol kartu lawan, baca petunjuk dari setiap pertanyaan, dan kumpulkan 13 set!
         </p>

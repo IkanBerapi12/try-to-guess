@@ -11,7 +11,7 @@ export const RulesModal: React.FC<RulesModalProps> = ({ onClose }) => {
       <div className="modal-card" onClick={(e) => e.stopPropagation()}>
         <div className="modal-header">
           <h3 style={{ margin: 0, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <BookOpen size={18} /> Aturan Main TEBAK SIMBOL
+            <BookOpen size={18} /> Aturan Main TRY TO GUESS
           </h3>
           <button className="btn btn-ghost btn-sm" onClick={onClose}>
             <X size={16} />

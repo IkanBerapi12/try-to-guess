@@ -1,4 +1,4 @@
-name: Deploy Tebak Simbol to GitHub Pages
+name: Deploy Try To Guess to GitHub Pages
 
 on:
   push:
