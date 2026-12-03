@@ -1,0 +1,15 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Dependencies & Build
+node_modules/
+dist/
+build/
+
+# Logs & Temp
+*.log
+*.tmp
